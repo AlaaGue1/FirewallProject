@@ -1,8 +1,8 @@
 import sys
 import time
-from scapy.all import send, IP, TCP, sendp
+from scapy.all import Ether, IP, TCP, sendp
 
-TARGET_IP = " 10.87.107.96"
+TARGET_IP = "10.87.107.96"
 INTERFACE = "ens3"
 NUM_PACKETS = 100
 DURATION = 5
