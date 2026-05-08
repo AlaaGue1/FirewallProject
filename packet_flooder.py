@@ -7,7 +7,6 @@ INTERFACE = "ens3"
 NUM_PACKETS = 1000
 DURATION = 5
 
-
 def send_packets(target_ip, interface, num_packets, duration):
     packet = Ether() / IP(dst=target_ip) / TCP()
     end_time = time.time() + duration
